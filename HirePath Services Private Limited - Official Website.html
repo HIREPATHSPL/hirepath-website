@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HirePath Services Private Limited | Empowering Skills, Enabling Futures</title>
+    <meta name="description" content="HirePath Services Private Limited - Staffing, Recruitment, Skill Development (BSDM, PMKVY), NATS/NAPS, Internships & Career Consulting in Bihar, India.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0B2545',
+                            dark: '#07192F',
+                            light: '#133763',
+                        },
+                        emerald: {
+                            DEFAULT: '#059669',
+                            dark: '#047857',
+                            light: '#10B981',
+                        },
+                        slatebrand: {
+                            dark: '#0F172A',
+                            muted: '#475569',
+                            soft: '#F8FAFC',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        body: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #0F172A;
+            background-color: #FFFFFF;
+        }
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .card-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(11, 37, 69, 0.12);
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
+        }
+        .wa-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #059669;
+            animation: pulse-ring 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- ==================== TOP INFO BAR ==================== -->
+    <div class="bg-navy-dark text-slate-200 text-xs border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <div class="flex items-center gap-2 font-medium tracking-wide">
+                <i class="fa-solid fa-building-shield text-emerald-light"></i>
+                <span>CIN: U85500BR2025PTC077200</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+                <a href="tel:+919060956891" class="hover:text-emerald-light transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-emerald-light"></i> +91 9060956891
+                </a>
+                <a href="tel:+919709767237" class="hover:text-emerald-light transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-emerald-light"></i> +91 9709767237
+                </a>
+                <a href="mailto:info@hirepathspl.in" class="hover:text-emerald-light transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-emerald-light"></i> info@hirepathspl.in
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY NAVBAR ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center overflow-hidden p-1 shadow-sm">
+                        <!-- Place LOGO.webp in the same folder as index.html -->
+                        <img src="LOGO.webp" alt="HirePath Logo" class="w-full h-full object-contain"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <!-- Clean SVG Fallback Emblem -->
+                        <svg class="hidden w-9 h-9 text-navy" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="64" height="64" rx="14" fill="#0B2545"/>
+                            <path d="M18 44V20H24V29H40V20H46V44H40V34H24V44H18Z" fill="#FFFFFF"/>
+                            <path d="M14 50C26 43 38 43 50 50" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block font-heading font-extrabold text-navy text-lg sm:text-xl tracking-tight">HirePath Services</span>
+                        <span class="block text-[11px] font-semibold text-emerald uppercase tracking-wider">Private Limited</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-emerald transition">Home</a>
+                    <a href="#about" class="hover:text-emerald transition">About</a>
+                    <a href="#services" class="hover:text-emerald transition">Services</a>
+                    <a href="#leadership" class="hover:text-emerald transition">Leadership</a>
+                    <a href="#partners" class="hover:text-emerald transition">Partners</a>
+                    <a href="#contact" class="hover:text-emerald transition">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <button type="button" onclick="openWhatsApp()"
+                        class="hidden sm:inline-flex items-center gap-2 bg-emerald hover:bg-emerald-dark text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-emerald/20 transition transform hover:-translate-y-0.5 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp Us</span>
+                    </button>
+
+                    <button type="button" id="mobileMenuBtn" aria-label="Toggle Menu"
+                        class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-navy border border-slate-200 hover:bg-slate-100 transition">
+                        <i class="fa-solid fa-bars text-xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">Home</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">About Company</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">Our Services</a>
+            <a href="#leadership" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">Leadership Messages</a>
+            <a href="#partners" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">Our Partners</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-emerald">Contact Us</a>
+            <div class="pt-2">
+                <button type="button" onclick="openWhatsApp()"
+                    class="w-full flex items-center justify-center gap-2 bg-emerald hover:bg-emerald-dark text-white font-semibold text-sm px-5 py-3 rounded-xl shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Chat on WhatsApp</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative bg-gradient-to-br from-navy-dark via-navy to-navy-light text-white overflow-hidden">
+        <!-- Geometric Pattern & Glow Accents -->
+        <div class="absolute inset-0 hero-pattern opacity-70"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-emerald/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-32 -left-24 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+            <div class="max-w-3xl">
+                <!-- Incorporation Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs sm:text-sm font-medium text-emerald-light mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-light animate-pulse"></span>
+                    <span>Incorporated under Companies Act, 2013 &bull; CIN: U85500BR2025PTC077200</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-5">
+                    Empowering Skills, <span class="text-emerald-light">Enabling Futures.</span>
+                </h1>
+
+                <!-- Hindi Tagline & Subheadline -->
+                <p class="text-xl sm:text-2xl font-semibold text-slate-100 mb-3">
+                    &ldquo;कौशल से कामयाबी तक&rdquo; <span class="text-slate-400 font-normal">| From Skills to Success</span>
+                </p>
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-10">
+                    Bridging the gap between skilled talent and leading organizations across India through ethical Staffing, Government-aligned Skill Development, Apprenticeships, Internships, and Career Consulting.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services"
+                       class="inline-flex items-center justify-center gap-2 bg-white text-navy hover:bg-slate-100 font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                        <span>Explore Services</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button type="button" onclick="openWhatsApp()"
+                        class="inline-flex items-center justify-center gap-2.5 bg-emerald hover:bg-emerald-dark text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow-lg shadow-emerald/30 transition transform hover:-translate-y-0.5 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Connect on WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="relative bg-navy-dark/80 border-t border-white/10 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-sm">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald/15 text-emerald-light flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">2025 Incorporated</p>
+                            <p class="text-xs text-slate-400">Private Limited Company</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald/15 text-emerald-light flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">BSDM / PMKVY</p>
+                            <p class="text-xs text-slate-400">NATS &amp; NAPS Aligned</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald/15 text-emerald-light flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Staffing &amp; Skilling</p>
+                            <p class="text-xs text-slate-400">End-to-End Workforce</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald/15 text-emerald-light flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Patna &amp; Begusarai</p>
+                            <p class="text-xs text-slate-400">Growing Bihar Network</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT COMPANY SECTION ==================== -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left Column: Company Overview -->
+                <div>
+                    <span class="inline-block text-emerald font-bold text-xs uppercase tracking-widest mb-2">About Our Company</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy leading-tight mb-5">
+                        Building Skilled Workforce &amp; Trusted Career Pathways
+                    </h2>
+                    <p class="text-slatebrand-muted leading-relaxed mb-4">
+                        <strong class="text-navy">HirePath Services Private Limited</strong> (CIN: U85500BR2025PTC077200) is a fast-growing Indian corporate specializing in Staffing, Recruitment, Skill Development, Apprenticeship Facilitation, and Career Consulting.
+                    </p>
+                    <p class="text-slatebrand-muted leading-relaxed mb-8">
+                        Rooted in Bihar with offices in Patna and Begusarai, we partner with government initiatives, educational institutions, NGOs, and private enterprises to nurture job-ready talent and deliver reliable manpower solutions with 100% transparency and compliance.
+                    </p>
+
+                    <!-- Mission & Vision Boxes -->
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-2xl bg-slatebrand-soft border border-slate-200">
+                            <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-navy text-lg mb-1.5">Our Mission</h3>
+                            <p class="text-sm text-slatebrand-muted leading-relaxed">
+                                To equip youth with industry-relevant skills and connect organizations with dependable, trained talent seamlessly.
+                            </p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slatebrand-soft border border-slate-200">
+                            <div class="w-10 h-10 rounded-xl bg-emerald text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-eye"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-navy text-lg mb-1.5">Our Vision</h3>
+                            <p class="text-sm text-slatebrand-muted leading-relaxed">
+                                To become a nationally respected catalyst for youth employability, ethical staffing, and sustainable economic growth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Core Values Grid -->
+                <div class="bg-slatebrand-soft p-6 sm:p-8 rounded-3xl border border-slate-200">
+                    <h3 class="font-heading text-xl font-bold text-navy mb-6 flex items-center gap-2.5">
+                        <i class="fa-solid fa-gem text-emerald"></i>
+                        <span>Our Core Values</span>
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                            <div class="w-11 h-11 rounded-xl bg-navy/10 text-navy flex items-center justify-center mb-3 text-lg">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-navy mb-1">Integrity</h4>
+                            <p class="text-xs sm:text-sm text-slatebrand-muted">Honest, transparent communication with candidates, clients, and partners.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                            <div class="w-11 h-11 rounded-xl bg-emerald/10 text-emerald flex items-center justify-center mb-3 text-lg">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-navy mb-1">Excellence</h4>
+                            <p class="text-xs sm:text-sm text-slatebrand-muted">High standards in training delivery, screening quality, and client service.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                            <div class="w-11 h-11 rounded-xl bg-emerald/10 text-emerald flex items-center justify-center mb-3 text-lg">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-navy mb-1">Empowerment</h4>
+                            <p class="text-xs sm:text-sm text-slatebrand-muted">Creating real, dignified career opportunities for youth from every background.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm card-hover">
+                            <div class="w-11 h-11 rounded-xl bg-navy/10 text-navy flex items-center justify-center mb-3 text-lg">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-navy mb-1">Compliance</h4>
+                            <p class="text-xs sm:text-sm text-slatebrand-muted">Strict adherence to statutory, government, and corporate governance norms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 bg-slatebrand-soft border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block text-emerald font-bold text-xs uppercase tracking-widest mb-2">What We Do</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy mb-4">Our Core Services</h2>
+                <p class="text-slatebrand-muted">
+                    Comprehensive workforce, skilling, and institutional solutions designed to turn potential into measurable success.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">Staffing &amp; Recruitment</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        End-to-end permanent, contractual, and bulk manpower hiring across IT, healthcare, corporate, and field operations with rigorous screening.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">Skill Development Programs</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        Structured training execution aligned with <strong>BSDM, PMKVY</strong>, and industry-recognized frameworks to build certified, job-ready youth.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">NATS / NAPS &amp; Apprenticeships</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        Smooth facilitation of National Apprenticeship Training &amp; Promotion Schemes connecting graduates and ITI/diploma holders with employers.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">Internships &amp; NEP 2020 Training</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        Credit-based, industry-oriented internships aligned with <strong>NEP 2020</strong> to give college students hands-on project exposure and mentorship.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">Career Consulting &amp; Counselling</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        Personalized career roadmaps, resume building, soft-skills grooming, and interview preparation to help candidates achieve their goals.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy mb-2.5">Institutional &amp; Corporate Partnerships</h3>
+                    <p class="text-sm text-slatebrand-muted leading-relaxed flex-grow">
+                        Strategic MoUs with universities, colleges, foundations, and enterprises for campus drives, placement cells, and joint training projects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LEADERSHIP / DIRECTORS' MESSAGE ==================== -->
+    <section id="leadership" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block text-emerald font-bold text-xs uppercase tracking-widest mb-2">Leadership</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy mb-4">Directors' Message</h2>
+                <p class="text-slatebrand-muted">
+                    Driven by purpose, discipline, and a shared commitment to building Bihar and India's next generation of skilled professionals.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Director 1: Mukesh Kumar -->
+                <div class="bg-slatebrand-soft rounded-3xl border border-slate-200 p-7 sm:p-9 card-hover flex flex-col">
+                    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 mb-6">
+                        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-4 border-white shadow-lg shrink-0 bg-navy flex items-center justify-center">
+                            <!-- Place MUKESHPIC_2.Jpg in the same folder -->
+                            <img src="MUKESHPIC_2.Jpg" alt="Mukesh Kumar - Director"
+                                 class="w-full h-full object-cover object-top"
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span class="hidden text-white font-heading font-extrabold text-2xl">MK</span>
+                        </div>
+                        <div class="text-center sm:text-left pt-1">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald/15 text-emerald font-bold text-xs uppercase tracking-wider mb-2">
+                                Director
+                            </span>
+                            <h3 class="font-heading text-2xl font-extrabold text-navy">Mukesh Kumar</h3>
+                            <p class="text-sm font-semibold text-slate-600 mt-0.5">MCA &amp; M.Sc.</p>
+                            <p class="text-xs text-slate-500 mt-1">HirePath Services Private Limited</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-white p-6 rounded-2xl border border-slate-200/80 flex-grow">
+                        <i class="fa-solid fa-quote-left text-emerald/25 text-3xl absolute top-4 left-4"></i>
+                        <p class="text-sm sm:text-base text-slatebrand-muted leading-relaxed pl-2 pt-3 italic">
+                            &ldquo;Our vision behind HirePath Services Private Limited is simple yet powerful: every talented youth deserves the right guidance, practical skills, and a fair opportunity to succeed. Through ethical staffing, transparent governance, and industry-aligned training, we are committed to building a trusted national partner for both ambitious learners and growing organizations.&rdquo;
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Director 2: Er. Manish Kumar -->
+                <div class="bg-slatebrand-soft rounded-3xl border border-slate-200 p-7 sm:p-9 card-hover flex flex-col">
+                    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 mb-6">
+                        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-4 border-white shadow-lg shrink-0 bg-navy flex items-center justify-center">
+                            <!-- Place Professional Navy Suit Headshot.png in the same folder -->
+                            <img src="Professional Navy Suit Headshot.png" alt="Er. Manish Kumar - Co-Director"
+                                 class="w-full h-full object-cover object-top"
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span class="hidden text-white font-heading font-extrabold text-2xl">EMK</span>
+                        </div>
+                        <div class="text-center sm:text-left pt-1">
+                            <span class="inline-block px-3 py-1 rounded-full bg-navy/10 text-navy font-bold text-xs uppercase tracking-wider mb-2">
+                                Co-Director
+                            </span>
+                            <h3 class="font-heading text-2xl font-extrabold text-navy">Er. Manish Kumar</h3>
+                            <p class="text-sm font-semibold text-slate-600 mt-0.5">Operations &amp; Strategic Partnerships</p>
+                            <p class="text-xs text-slate-500 mt-1">HirePath Services Private Limited</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-white p-6 rounded-2xl border border-slate-200/80 flex-grow">
+                        <i class="fa-solid fa-quote-left text-navy/20 text-3xl absolute top-4 left-4"></i>
+                        <p class="text-sm sm:text-base text-slatebrand-muted leading-relaxed pl-2 pt-3 italic">
+                            &ldquo;Strong execution and meaningful partnerships turn vision into impact. At HirePath Services, we focus on delivering measurable outcomes—connecting institutions, government programs, and corporates to create sustainable career pathways. Together with our partners and team, we strive for excellence in every training batch and placement we deliver.&rdquo;
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== OUR PARTNER COMPANIES SECTION ==================== -->
+    <section id="partners" class="py-20 bg-slatebrand-soft border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block text-emerald font-bold text-xs uppercase tracking-widest mb-2">Trusted Network</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy mb-4">Our Partner Companies</h2>
+                <p class="text-slatebrand-muted">
+                    Collaborating with leading technology, healthcare, and social welfare organizations to amplify skill development and employment.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Partner 1: Info Doskey Software Pvt. Ltd. -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-navy/5 border border-navy/10 text-navy flex items-center justify-center text-2xl mb-4">
+                        <!-- Swap in local logo image here: <img src="doskey-software.png" alt="Info Doskey Software" class="w-full h-full object-contain p-1"> -->
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-navy text-base mb-1">Info Doskey Software Pvt. Ltd.</h3>
+                    <p class="text-xs font-semibold text-emerald mb-2">Technology &amp; Software Partner</p>
+                    <p class="text-xs text-slatebrand-muted mt-auto">IT Solutions &amp; Technical Internships</p>
+                </div>
+
+                <!-- Partner 2: Info Doskey Healthcare Pvt. Ltd. -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-red-50 border border-red-100 text-red-600 flex items-center justify-center text-2xl mb-4">
+                        <!-- Swap in local logo image here: <img src="image_1cc5ba.png" alt="Info Doskey Healthcare" class="w-full h-full object-contain p-1"> -->
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-navy text-base mb-1">Info Doskey Healthcare Pvt. Ltd.</h3>
+                    <p class="text-xs font-semibold text-emerald mb-2">Healthcare Partner</p>
+                    <p class="text-[11px] font-medium text-slate-500 mt-auto">CIN: U85191BR2013PTC021247</p>
+                </div>
+
+                <!-- Partner 3: Priyanshi Utkarsh Jan Kalyan Foundation -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-blue-50 border border-blue-100 text-blue-700 flex items-center justify-center text-2xl mb-4">
+                        <!-- Swap in local logo image here: <img src="image_1bd4b8.png" alt="Priyanshi Utkarsh Foundation" class="w-full h-full object-contain p-1"> -->
+                        <i class="fa-solid fa-hands-holding-child"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-navy text-base mb-1">Priyanshi Utkarsh Jan Kalyan Foundation</h3>
+                    <p class="text-xs font-semibold text-emerald mb-2">NGO &amp; Skilling Partner</p>
+                    <p class="text-[11px] font-medium text-slate-500 mt-auto">CIN: U88100BR2024NPL069228</p>
+                </div>
+
+                <!-- Partner 4: Aviral Welfare Foundation -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald/10 border border-emerald/20 text-emerald flex items-center justify-center text-2xl mb-4">
+                        <!-- Swap in local logo image here: <img src="image_182fef.png" alt="Aviral Welfare Foundation" class="w-full h-full object-contain p-1"> -->
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-navy text-base mb-1">Aviral Welfare Foundation</h3>
+                    <p class="text-xs font-semibold text-emerald mb-2">Section 8 Welfare &amp; Training Partner</p>
+                    <p class="text-xs text-slatebrand-muted italic mt-auto">&ldquo;Shaping Tomorrow's Bharat&rdquo;</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE HIREPATH ==================== -->
+    <section class="py-16 bg-gradient-to-r from-navy-dark via-navy to-navy-light text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold mb-3">Why Choose HirePath Services?</h2>
+                <p class="text-slate-300 text-sm sm:text-base">Delivering dependable workforce and skilling excellence backed by compliance and local insight.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <i class="fa-solid fa-file-shield text-emerald-light text-2xl mb-3"></i>
+                    <h3 class="font-heading font-bold text-lg mb-1.5">Government-Aligned Compliance</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">Transparent statutory processes aligned with MCA, BSDM, PMKVY, NATS, and NAPS norms.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <i class="fa-solid fa-user-check text-emerald-light text-2xl mb-3"></i>
+                    <h3 class="font-heading font-bold text-lg mb-1.5">Experienced Leadership</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">Guided by qualified directors dedicated to youth empowerment and corporate integrity.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <i class="fa-solid fa-diagram-project text-emerald-light text-2xl mb-3"></i>
+                    <h3 class="font-heading font-bold text-lg mb-1.5">End-to-End Execution</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">From candidate mobilization and training to assessment, placement, and post-hire support.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <i class="fa-solid fa-network-wired text-emerald-light text-2xl mb-3"></i>
+                    <h3 class="font-heading font-bold text-lg mb-1.5">Strong Regional Network</h3>
+                    <p class="text-xs sm:text-sm text-slate-300">Deep presence across Patna, Begusarai, and surrounding districts for rapid deployment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT US & INQUIRY SECTION ==================== -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block text-emerald font-bold text-xs uppercase tracking-widest mb-2">Get In Touch</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy mb-4">Contact Us &amp; Inquiries</h2>
+                <p class="text-slatebrand-muted">
+                    Looking for staffing solutions, skill training partnerships, or career guidance? Reach out directly and our team will respond promptly.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-12">
+                <!-- Left Column: Office Details -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="p-6 rounded-2xl bg-slatebrand-soft border border-slate-200 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-white flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-navy mb-1">Patna Office</h3>
+                            <p class="text-sm text-slatebrand-muted leading-relaxed">
+                                Near Pensioner Park, New Patliputra Colony, Patliputra Colony, Patna, Bihar
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slatebrand-soft border border-slate-200 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-white flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-navy mb-1">Begusarai Office</h3>
+                            <p class="text-sm text-slatebrand-muted leading-relaxed">
+                                Bandwar, Begusarai, Bihar
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slatebrand-soft border border-slate-200 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-emerald text-white flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-navy mb-1">Call Us</h3>
+                            <p class="text-sm text-slatebrand-muted">
+                                <a href="tel:+919060956891" class="hover:text-emerald font-semibold transition">+91 9060956891</a><br>
+                                <a href="tel:+919709767237" class="hover:text-emerald font-semibold transition">+91 9709767237</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slatebrand-soft border border-slate-200 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-emerald text-white flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-navy mb-1">Email Us</h3>
+                            <p class="text-sm text-slatebrand-muted">
+                                <a href="mailto:info@hirepathspl.in" class="hover:text-emerald font-semibold transition">info@hirepathspl.in</a><br>
+                                <a href="mailto:mukesh@hirepathspl.in" class="hover:text-emerald font-semibold transition">mukesh@hirepathspl.in</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openWhatsApp()"
+                        class="w-full flex items-center justify-center gap-3 bg-emerald hover:bg-emerald-dark text-white font-bold text-base py-4 px-6 rounded-2xl shadow-lg shadow-emerald/25 transition transform hover:-translate-y-0.5 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>Direct Chat on WhatsApp (9060956891)</span>
+                    </button>
+                </div>
+
+                <!-- Right Column: Interactive Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slatebrand-soft p-7 sm:p-9 rounded-3xl border border-slate-200 shadow-sm">
+                        <h3 class="font-heading text-2xl font-bold text-navy mb-2">Send an Inquiry</h3>
+                        <p class="text-sm text-slatebrand-muted mb-6">Fill out the details below and connect straight to our WhatsApp desk.</p>
+
+                        <!-- Confirmation Banner (Hidden by default) -->
+                        <div id="formSuccessBanner" class="hidden mb-6 p-4 rounded-xl bg-emerald/10 border border-emerald/30 text-emerald-dark text-sm font-medium flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-lg"></i>
+                            <span>Thank you! Opening WhatsApp with your inquiry details...</span>
+                        </div>
+
+                        <form id="inquiryForm" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="fullName" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">Full Name *</label>
+                                    <input type="text" id="fullName" required placeholder="Enter your full name"
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald focus:border-emerald transition">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">Phone Number *</label>
+                                    <input type="tel" id="phone" required placeholder="+91 XXXXX XXXXX"
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald focus:border-emerald transition">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="email" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">Email Address</label>
+                                    <input type="email" id="email" placeholder="you@example.com"
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald focus:border-emerald transition">
+                                </div>
+                                <div>
+                                    <label for="service" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">Service Interest *</label>
+                                    <select id="service" required
+                                            class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald focus:border-emerald transition">
+                                        <option value="Staffing & Recruitment">Staffing &amp; Recruitment</option>
+                                        <option value="Skill Development (BSDM/PMKVY)">Skill Development (BSDM/PMKVY)</option>
+                                        <option value="NATS / NAPS & Apprenticeships">NATS / NAPS &amp; Apprenticeships</option>
+                                        <option value="Internships & NEP 2020 Training">Internships &amp; NEP 2020 Training</option>
+                                        <option value="Career Consulting & Counselling">Career Consulting &amp; Counselling</option>
+                                        <option value="Institutional / Corporate Partnership">Institutional / Corporate Partnership</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">Your Message *</label>
+                                <textarea id="message" rows="4" required placeholder="Tell us about your requirement, training batch, or inquiry..."
+                                          class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald focus:border-emerald transition"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                    class="w-full flex items-center justify-center gap-2.5 bg-navy hover:bg-navy-light text-white font-bold text-base py-3.5 px-6 rounded-xl shadow-md transition transform hover:-translate-y-0.5 cursor-pointer">
+                                <span>Submit Inquiry via WhatsApp</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-navy-dark text-slate-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Col 1: Brand -->
+                <div>
+                    <h3 class="font-heading text-xl font-extrabold text-white mb-2">HirePath Services</h3>
+                    <p class="text-xs font-semibold text-emerald-light uppercase tracking-wider mb-3">Private Limited</p>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                        &ldquo;कौशल से कामयाबी तक&rdquo;<br>Empowering Skills, Enabling Futures.
+                    </p>
+                    <span class="inline-block text-xs bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg text-slate-200 font-medium">
+                        CIN: U85500BR2025PTC077200
+                    </span>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="font-heading font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-emerald-light transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-emerald-light transition">About Company</a></li>
+                        <li><a href="#services" class="hover:text-emerald-light transition">Our Services</a></li>
+                        <li><a href="#leadership" class="hover:text-emerald-light transition">Leadership Messages</a></li>
+                        <li><a href="#partners" class="hover:text-emerald-light transition">Partner Companies</a></li>
+                        <li><a href="#contact" class="hover:text-emerald-light transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Offices -->
+                <div>
+                    <h4 class="font-heading font-bold text-white mb-4">Our Offices</h4>
+                    <div class="space-y-3 text-sm text-slate-400">
+                        <p><strong class="text-white">Patna:</strong> Near Pensioner Park, New Patliputra Colony, Patliputra Colony, Patna, Bihar</p>
+                        <p><strong class="text-white">Begusarai:</strong> Bandwar, Begusarai, Bihar</p>
+                    </div>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div>
+                    <h4 class="font-heading font-bold text-white mb-4">Contact</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-emerald-light"></i> +91 9060956891</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-emerald-light"></i> +91 9709767237</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-emerald-light"></i> info@hirepathspl.in</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-emerald-light"></i> mukesh@hirepathspl.in</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 HirePath Services Private Limited. All rights reserved.</p>
+                <p>Built with pride for Bihar &amp; India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <button type="button" onclick="openWhatsApp()" aria-label="Chat on WhatsApp"
+        class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald hover:bg-emerald-dark text-white shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110 wa-pulse cursor-pointer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Dynamic WhatsApp launcher (avoids raw external wa.me hrefs)
+        function openWhatsApp(customMessage) {
+            const defaultMsg = 'Hello HirePath Services Private Limited! I would like to inquire about your Staffing / Skilling services.';
+            const msg = customMessage || defaultMsg;
+            const base = 'https://wa.me/';
+            const url = base + '919060956891?text=' + encodeURIComponent(msg);
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        mobileMenuBtn.addEventListener('click', function () {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Interactive Inquiry Form Submission -> WhatsApp
+        const inquiryForm = document.getElementById('inquiryForm');
+        const formSuccessBanner = document.getElementById('formSuccessBanner');
+
+        inquiryForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('fullName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim() || 'Not provided';
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value.trim();
+
+            const formattedMsg =
+                `*New Website Inquiry - HirePath Services*\n\n` +
+                `*Name:* ${name}\n` +
+                `*Phone:* ${phone}\n` +
+                `*Email:* ${email}\n` +
+                `*Service:* ${service}\n` +
+                `*Message:* ${message}`;
+
+            formSuccessBanner.classList.remove('hidden');
+            openWhatsApp(formattedMsg);
+
+            setTimeout(() => {
+                inquiryForm.reset();
+            }, 600);
+        });
+    </script>
+</body>
+</html>
